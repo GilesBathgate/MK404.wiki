@@ -25,7 +25,8 @@ Windows is not natively supported, but MK404 can be run through Cygwin. It is cu
 * `avr-gcc`
 
 #### Note: 
-Due to SimAVR's heavy dependency on POSIX features (some of which we also use) and the fact I run Linux as my day-to-day OS, it is unlikely there will be a native Windows build in the foreseeable future. If you encounter issues with the Windows build, you are welcome to file a bug report and I'll make a best effort to address it, but I cannot make any guarantees.
+- Due to SimAVR's heavy dependency on POSIX features (some of which we also use) and the fact I run Linux as my day-to-day OS, it is unlikely there will be a native Windows build in the foreseeable future. If you encounter issues with the Windows build, you are welcome to file a bug report and I'll make a best effort to address it, but I cannot make any guarantees.
+- There is a known issue with TelemetryHost causing a segfault trying to register its scripting actions/menu. This is disabled for now, if you need this feature on Cygwin, please feel free to open an issue.
 
 ## OSX:
 
