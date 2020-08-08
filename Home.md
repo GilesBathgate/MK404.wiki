@@ -6,16 +6,16 @@ This is a new addition so we'll see what it morphs into... I envision it'll expa
 ### Command line arguments:
 - Current arguments can be viewed with the -h flag, should this README become outdated.
 
-[Argument reference](autogen/CommandLine.md)
+[Argument reference](CommandLine)
 
 ### Scripting:
 - The simulator supports basic command line scripting. At some point we will probably also support more advanced VCD input options.
 
-[General scripting info](/vintagepc/MK404/scripts/Scripting.md)
+[General scripting info](/vintagepc/MK404/blob/master/scripts/Scripting.md)
 
-[Script command reference](autogen/Scripting.md)
+[Script command reference](Scripting)
 
 ### Telemetry:
 - The simulator's VCD trace system is categorized so you can enable groups or individual trace items from the command line with the `-t` argument.
 
-[Trace option reference](autogen/TraceOptions.md)
+[Trace option reference](TraceOptions)
