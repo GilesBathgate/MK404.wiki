@@ -13,6 +13,12 @@ Due to SimAVR's heavy dependency on POSIX features (some of which we also use) a
 
 Thanks to a contribution from @bozzzzo the current code (Aug 2020) compiles and appears to run on OSX. We have added a build runner (macos-latest) in an effort to maintain this functionality. You are welcome to file bug reports and as with Windows I will do my best, but as I do not have the hardware or software in question, my support abilities will be severely limited.
 
+You will need the following in addition to the standard Clang toolchain:
+
+`brew cask install xquartz`
+`brew tap osx-cross/avr`
+`brew install libelf freeglut glew SDL avr-gcc`
+
 #### Note:
 
 OSX is apparently deprecating OpenGL, so we do not know how long this support will last. 
