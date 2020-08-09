@@ -1,0 +1,86 @@
+:imagesdir: images/archive
+:toc:
+
+## About this page
+
+This is just an interesting page featuring some screenshots of the development process for those interested. 
+It's basically a showcase of how things grew over time and various neat milestones.
+
+## Timeline
+
+### Very first bootloader boot
+image::bootloader.png[]
+Hello World!
+
+### Missing SPI Flash
+image::W25X20CL.png[]
+Also shows some LCD wrapping issues that early versions suffered
+
+### First boot completed!
+image::First_completed_boot.png[]
+One of the first times boot completed, along with custom LCD chars!
+
+### XYZ Cal
+image::First_Cal.png[]
+XYZ Calibration completed! (after the PINDA was implemented, and with some motor visuals)
+
+### First Selftest finished!
+image::First_selftest.png[]
+Not long after that, MK404 completed its first self-test, and passed with flying colours!
+
+### Language Support
+image::Languages.png[]
+Langauge support took a while, due to issues with Optiboot, PTYs and flashing with avrdude-slic3r. Thanks to leptun for his work on implementing the SPI flash chip!
+
+### MMU2 Appears
+image::First_MMU2.png[]
+Things got a little crazy when we added a second AVR and simulated the MMU2...
+
+### MK404 Goes 3D
+image::First_3D.png[]
+3D visualization was a lot of work... Getting the OBJ files to load and render properly was tricky. 
+
+### I Heard You Like Displays...
+image::Partial_3D.png[]
+Eventually, it was functional, including a copy of the display!
+
+### Final 3D visuals
+image::../Advanced_gfx.png[]
+
+### Y U NO PRINT??!?...
+image::Print_visual.png[]
+Not long after the 3D rendering, there was a request for printed parts to be rendered too... so I poked around a bit with a proof of concept.
+
+### Major milestone: First Benchy!
+image::First_benchy.png[]
+Of course, once the print display was working, we had to print a benchy. This printer has some stringing issues...
+
+### The Second Benchy
+image::Second_benchy.png[]
+Stringing issues resolved, along with some better lighting and now we have something we can call a proper Benchy!
+
+### ... ALL the colours!
+image::MMU_multicolor.png[]
+because a single colour is so boring, right?
+
+image::Multicolor.png[]
+
+### MK404 tries Marlin
+image::Marlin_fail.png[]
+Our first attempt to boot Marlin didn't go so well....
+
+### Marlin Fishing
+image::Marlin_boot.png[]
+But after figuring out some underlying issues, we caught that particular fish.
+
+### Ow! Hot!2
+image::Heaters.gif[]
+Thanks to wavexx for his heater visualization improvements!
+
+### MK404 Gets An Upgrade
+image::Bear.png[]
+Roar!
+
+### Too many keyboard keys!
+image::Menu.png[]
+A menu addition to combat the issue of having to remember all the different key controls...
