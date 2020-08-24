@@ -1,6 +1,6 @@
 ```
 ***************************************
-* dev1+rev6ad668b-modified            *
+* dev1+reve8404c8-modified            *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -10,9 +10,10 @@ USAGE:
    ./MK404  [--markdown] [-b] [-d] ...  [-f <filename>] [-g <none|lite
             |fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G|32M|512M
             |64M>] [-l] [-m] [-n] [--script <filename.txt>] [--scripthelp]
-            [-s] [--sdimage <filename.img>] [-t <string>] ...  [--tracerate
-            <integer>] [-v] ...  [-w] [--] [--version] [-h] <Prusa_MK3
-            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2>
+            [-s] [--sdimage <filename.img>] [--test] [-t <string>] ... 
+            [--tracerate <integer>] [-v] ...  [-w] [--] [--version] [-h]
+            <Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2
+            |Test_Printer>
 
 
 Where: 
@@ -68,6 +69,9 @@ Where:
    --sdimage <filename.img>
      Use the given SD card .img file instead of the default
 
+   --test
+     Run it test mode (no graphics, don't auto-exit.
+
    -t <string>,  --trace <string>  (accepted multiple times)
      Enables VCD traces for the specified categories or IRQs. use '-t ?' to
      get a printout of available traces
@@ -91,7 +95,7 @@ Where:
    -h,  --help
      Displays usage information and exits.
 
-   <Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2>
+   <Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
      Model name of the printer to run
 
 

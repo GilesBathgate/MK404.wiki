@@ -26,9 +26,11 @@ Fan_>Fan.tach_out| `Fan` `InputPin`
 Heater_B_<heater.digital_in| `Heater`
 Heater_B_<heater.pwm_in| `Heater` `PWM`
 Heater_B_>heater.on| `Heater` `Misc`
+Heater_B_>heater.temp_out| `Heater`
 Heater_H_<heater.digital_in| `Heater`
 Heater_H_<heater.pwm_in| `Heater` `PWM`
 Heater_H_>heater.on| `Heater` `Misc`
+Heater_H_>heater.temp_out| `Heater`
 LCD_8<hd44780.BRIGHTNESS_PWM_IN| `Display` `PWM`
 LCD_8>hd44780.DATA_IN| `Display`
 LCD_<hd44780.E| `Display` `OutputPin`
@@ -110,9 +112,11 @@ Z_>tmc2130.diag_out| `InputPin` `Stepper`
  - Heater_B_<heater.pwm_in
  - Heater_B_<heater.digital_in
  - Heater_B_>heater.on
+ - Heater_B_>heater.temp_out
  - Heater_H_<heater.pwm_in
  - Heater_H_<heater.digital_in
  - Heater_H_>heater.on
+ - Heater_H_>heater.temp_out
 #### InputPin
  - SDCard_>SD.card_present
  - Fan_>Fan.tach_out

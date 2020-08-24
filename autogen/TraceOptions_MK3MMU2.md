@@ -31,9 +31,11 @@ HC595_<hc959.reset_in| `OutputPin` `Misc`
 Heater_B_<heater.digital_in| `Heater`
 Heater_B_<heater.pwm_in| `Heater` `PWM`
 Heater_B_>heater.on| `Heater` `Misc`
+Heater_B_>heater.temp_out| `Heater`
 Heater_H_<heater.digital_in| `Heater`
 Heater_H_<heater.pwm_in| `Heater` `PWM`
 Heater_H_>heater.on| `Heater` `Misc`
+Heater_H_>heater.temp_out| `Heater`
 I_8<tmc2130.byte_in| `SPI` `Stepper`
 I_8>tmc2130.byte_out| `SPI` `Stepper`
 I_<tmc2130.cs_in| `SPI` `Stepper` `OutputPin`
@@ -140,9 +142,11 @@ Z_>tmc2130.diag_out| `InputPin` `Stepper`
  - Heater_B_<heater.pwm_in
  - Heater_B_<heater.digital_in
  - Heater_B_>heater.on
+ - Heater_B_>heater.temp_out
  - Heater_H_<heater.pwm_in
  - Heater_H_<heater.digital_in
  - Heater_H_>heater.on
+ - Heater_H_>heater.temp_out
 #### InputPin
  - P_>tmc2130.diag_out
  - S_>tmc2130.diag_out
