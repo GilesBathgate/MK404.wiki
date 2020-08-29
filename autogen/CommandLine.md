@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+revec0dc52-modified *
+*                     v0.9.4-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
