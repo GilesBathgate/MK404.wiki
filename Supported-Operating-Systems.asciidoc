@@ -36,7 +36,8 @@ Windows is not natively supported, but MK404 can be run through Cygwin. It is cu
 Thanks to a contribution from @bozzzzo the current code (Aug 2020) compiles and appears to run on OSX. We have added a build runner (macos-latest) in an effort to maintain this functionality. You are welcome to file bug reports and as with Windows I will do my best, but as I do not have the hardware or software in question, my support abilities will be severely limited.
 
 You will need the following in addition to the standard Clang toolchain:
-*Note: The build runner expects to find these packages in /usr/local/opt, which appears to be the homebrew default. If you use a different package manager or have these packages installed elsewhere, you may need to symlink the libraries here (at least, until such a time as we assemble a bundled package with dependencies*
+
+*Note: The build runner expects to find these packages in /usr/local/opt, which appears to be the homebrew default. If you use a different package manager or have these packages installed elsewhere, you may need to symlink the libraries here (at least, until such a time as we assemble a bundled package with dependencies.*
 
 * `brew cask install xquartz`
 * `brew tap osx-cross/avr`
