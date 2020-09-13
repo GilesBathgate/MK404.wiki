@@ -32,6 +32,10 @@
  - `Resume()                      ` - `Resumes fan from a stall condition`
  - `SetPWM(int)                   ` - `Sets the PWM to a specific value (0-255)`
  - `Stall()                       ` - `Stalls the fan`
+### GLHelper::
+ - `CheckPixel(uint32, uint32, uint32) ` - `Checks the pixel color at the given position matches specified (x,y,RGBA).`
+ - `SnapRect(string, int, int, int, int) ` - `Takes a snap a region (file,x,y,w,h)`
+ - `Snapshot(string)              ` - `Takes a snap of the current GL rendering`
 ### Heater_B::
  - `Resume()                      ` - `Resumes auto PWM control and clears the 'stopheating' flag`
  - `SetPWM(int)                   ` - `Sets the raw heater PWM value`
@@ -61,6 +65,9 @@
  - `Press()                       ` - `Simulate pressing the button`
  - `PressAndRelease()             ` - `Simulate pressing and then releasing  the button`
  - `Release()                     ` - `Simulate releasing the button`
+### Printer::
+ - `Key(string)                   ` - `Simulates a keypress of a given key (character)`
+ - `MouseBtn(int, int)            ` - `Simulates a mouse button (# = GL button enum, gl state)`
 ### SDCard::
  - `Mount(string)                 ` - `Mounts the specified file on the SD card.`
  - `Remount()                     ` - `Remounts the last mounted file, if any.`
