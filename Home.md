@@ -3,6 +3,21 @@
 
 This is a new addition so we'll see what it morphs into... I envision it'll expand as we need to document more technical info in a defined location. Please feel free to request pages or info and we'll do our best to get them put together!
 
+### Supported Printers, Current Status:
+Model|Status (Not started, In Progress, Awaiting Merge, or Finished)
+-----|------
+Prusa MK1 | <ul><li>- [ ] Awaiting Merge</li></ul>
+Prusa MK2/MK2S | <ul><li>- [ ] In Progress</li></ul>
+Prusa MK2/MK2S MMU | <ul><li>- [ ] In Progress</li></ul>
+Prusa MK2.5 | <ul><li>- [ ] In Progress</li></ul>
+Prusa MK2.5 MMU2 | <ul><li>- [ ] Not Started</li></ul>
+Prusa MK2.5S | <ul><li>- [ ] In Progress</li></ul>
+Prusa MK2.5S MMU2 | <ul><li>- [ ] Not Started</li></ul>
+Prusa MK3 | <ul><li>- [x] Finished</li></ul>
+Prusa MK3 MMU2 | <ul><li>- [x] Finished</li></ul>
+Prusa MK3S | <ul><li>- [x] Finished</li></ul>
+Prusa MK3S MMU2 | <ul><li>- [x] Finished</li></ul>
+
 ### Command line arguments:
 - Current arguments can be viewed with the -h flag, should this README become outdated.
 
