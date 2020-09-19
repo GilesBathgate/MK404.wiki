@@ -1,5 +1,5 @@
 # Select a printer to view scripting options:
-- [Scripting_MK3](Scripting_MK3)
-- [Scripting_MK3MMU2](Scripting_MK3MMU2)
-- [Scripting_MK3S](Scripting_MK3S)
-- [Scripting_MK3SMMU2](Scripting_MK3SMMU2)
+- [Scripting-Prusa_MK3](Scripting-Prusa_MK3)
+- [Scripting-Prusa_MK3MMU2](Scripting-Prusa_MK3MMU2)
+- [Scripting-Prusa_MK3S](Scripting-Prusa_MK3S)
+- [Scripting-Prusa_MK3SMMU2](Scripting-Prusa_MK3SMMU2)

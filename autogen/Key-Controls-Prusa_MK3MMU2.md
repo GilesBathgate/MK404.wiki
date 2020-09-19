@@ -1,0 +1,23 @@
+Available Key Controls:
+- `Enter` - Pushes and releases the encoder button 
+- `+` - Start VCD trace 
+- `-` - Stop VCD trace 
+- `1` - Toggles LCD Colour scheme 
+- `2` - MMU Left button 
+- `3` - MMU Middle button 
+- `4` - MMU Right button 
+- `A` - Resumes full-auto MMU mode. 
+- `F` - Toggle the FINDA 
+- `c` - Toggle SD card mount/unmount 
+- `f` - Toggles IR sensor Filament presence Toggle PAT9125 filament presence 
+- `h` - Pushes and long-holds the encoder button. 
+- `j` - Toggle a simulated jam on the PAT9125 
+- `m` - Mutes buzzer audio tones 
+- `p` - Triggers Power Panic line 
+- `q` - Shuts down the board and exits Shuts down the board and exits 
+- `r` - Resets the AVR/board Resets the AVR/board 
+- `s` - Twists encoder CW 
+- `t` - Triggers a factory reset (reset + hold encoder 
+- `w` - Twists encoder CCW 
+- `y` - Toggles the steel sheet on the heatbed 
+- `z` - Pauses/resumes AVR execution Pauses/resumes AVR execution 
