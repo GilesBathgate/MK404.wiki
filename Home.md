@@ -7,11 +7,11 @@ This is a new addition so we'll see what it morphs into... I envision it'll expa
 Model|Status (Not started, In Progress, Awaiting Merge, or Finished)
 -----|------
 Prusa MK1 | <ul><li>- [ ] Awaiting Merge</li></ul>
-Prusa MK2/MK2S | <ul><li>- [ ] In Progress</li></ul>
-Prusa MK2/MK2S MMU | <ul><li>- [ ] In Progress</li></ul>
-Prusa MK2.5 | <ul><li>- [ ] In Progress</li></ul>
+Prusa MK2/MK2S | <ul><li>- [ ] Awaiting Merge</li></ul>
+Prusa MK2/MK2S MMU | <ul><li>- [ ] Awaiting Merge</li></ul>
+Prusa MK2.5 | <ul><li>- [ ] Awaiting Merge</li></ul>
 Prusa MK2.5 MMU2 | <ul><li>- [ ] Not Started</li></ul>
-Prusa MK2.5S | <ul><li>- [ ] In Progress</li></ul>
+Prusa MK2.5S | <ul><li>- [ ] Awaiting Merge</li></ul>
 Prusa MK2.5S MMU2 | <ul><li>- [ ] Not Started</li></ul>
 Prusa MK3 | <ul><li>- [x] Finished</li></ul>
 Prusa MK3 MMU2 | <ul><li>- [x] Finished</li></ul>
