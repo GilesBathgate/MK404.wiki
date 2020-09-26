@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+revab781c7-modified *
+*            dev1+rev15d106f-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -12,8 +12,9 @@ USAGE:
             |64M>] [-k] [-l] [-m] [-n] [--script <filename.txt>]
             [--scripthelp] [-s] [--sdimage <filename.img>] [--test] [-t
             <string>] ...  [--tracerate <integer>] [-v] ...  [-w] [--]
-            [--version] [-h] <Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S
-            |Prusa_MK3SMMU2|Test_Printer>
+            [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
+            |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
+            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
 
 
 Where: 
@@ -98,7 +99,9 @@ Where:
    -h,  --help
      Displays usage information and exits.
 
-   <Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
+   <Prusa_MK1_mR13|Prusa_MK25S_mR13|Prusa_MK25_mR13|Prusa_MK2MMU_mR13
+      |Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2
+      |Test_Printer>
      Model name of the printer to run
 
 

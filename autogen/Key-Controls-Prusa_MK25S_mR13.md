@@ -1,0 +1,16 @@
+Available Key Controls:
+- `Enter` - Pushes and releases the encoder button 
+- `+` - Start VCD trace 
+- `-` - Stop VCD trace 
+- `1` - Toggles LCD Colour scheme 
+- `c` - Toggle SD card mount/unmount 
+- `f` - Toggle PAT9125 filament presence Toggles IR sensor Filament presence 
+- `h` - Pushes and long-holds the encoder button. 
+- `j` - Toggle a simulated jam on the PAT9125 
+- `m` - Mutes buzzer audio tones 
+- `q` - Shuts down the board and exits 
+- `r` - Resets the AVR/board 
+- `s` - Twists encoder CW 
+- `w` - Twists encoder CCW 
+- `y` - Toggles the steel sheet on the heatbed 
+- `z` - Pauses/resumes AVR execution 
