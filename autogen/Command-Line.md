@@ -1,23 +1,27 @@
 ```
 ***************************************
-*            dev1+revfa042b5-modified *
+*            dev1+rev2336da9-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
 
 USAGE: 
 
-   ./MK404  [--markdown] [-b] [-d] ...  [-f <filename>] [-g <none|lite
-            |fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G|32M|512M
-            |64M>] [-k] [-l] [-m] [-n] [--script <filename.txt>]
-            [--scripthelp] [-s] [--sdimage <filename.img>] [--test] [-t
-            <string>] ...  [--tracerate <integer>] [-v] ...  [-w] [--]
-            [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
+   ./MK404  [--3d-extrusion] [--markdown] [-b] [--colour-extrusion] [-d]
+            ...  [--extrusion <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f
+            <filename>] [-g <none|lite|fancy|bear>] [--gdb] [--image-size
+            <128M|1G|256M|2G|32M|512M|64M>] [-k] [-l] [-m] [-n] [--script
+            <filename.txt>] [--scripthelp] [-s] [--sdimage <filename.img>]
+            [--test] [-t <string>] ...  [--tracerate <integer>] [-v] ... 
+            [-w] [--] [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
             |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
             |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
 
 
 Where: 
+
+   --3d-extrusion
+     Visualize with 3D extrusions (can be GPU intensive for large prints)
 
    --markdown
      Used to auto-generate the items in refs/ as markdown
@@ -26,8 +30,15 @@ Where:
      Run bootloader on first start instead of going straight to the
      firmware.
 
+   --colour-extrusion
+     Colours extrusion by width (for advanced step/extrusion debugging.
+
    -d,  --debug  (accepted multiple times)
      Increases debugging output, where supported.
+
+   --extrusion <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>
+     Set Print visual type. HR options create a LOT of triangles, do not
+     use for large prints!
 
    -f <filename>,  --firmware <filename>
      hex/afx/elf Firmware file to load (default MK3S.afx)
