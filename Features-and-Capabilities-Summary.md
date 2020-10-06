@@ -59,4 +59,4 @@ w25x20cl| SPI flash chip for language storage on Einsy | ✔️ Works
 
 - Full integration with SimAVR's GDB capabilities for [debugging printer firmware](https://github.com/vintagepc/MK404/wiki/Debugging-Printer-Firmware-with-MK404). 
 
-- Actual simulation of extrusion volumes with `--extrusion <type>` and/or `--colour-extrusion` modes. See [Command Line(https://github.com/vintagepc/MK404/wiki/Command-Line) for options.
+- Actual simulation of extrusion volumes with `--extrusion <type>` and/or `--colour-extrusion` modes. See [Command Line](https://github.com/vintagepc/MK404/wiki/Command-Line) for options.
