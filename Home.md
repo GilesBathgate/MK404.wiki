@@ -6,17 +6,17 @@ This is a new addition so we'll see what it morphs into... I envision it'll expa
 ### Supported Printers, Current Status:
 Model|Status (Not started, In Progress, Awaiting Merge, or Finished)
 -----|------
-Prusa MK1 | <ul><li>- [x] Finished</li></ul>
-Prusa MK2/MK2S | <ul><li>- [x] Finished</li></ul>
-Prusa MK2/MK2S MMU | <ul><li>- [x] Finished</li></ul>
-Prusa MK2.5 | <ul><li>- [x] Finished</li></ul>
-Prusa MK2.5 MMU2 | <ul><li>- [ ] Not Started</li></ul>
-Prusa MK2.5S | <ul><li>- [x] Finished</li></ul>
-Prusa MK2.5S MMU2 | <ul><li>- [ ] Not Started</li></ul>
-Prusa MK3 | <ul><li>- [x] Finished</li></ul>
-Prusa MK3 MMU2 | <ul><li>- [x] Finished</li></ul>
-Prusa MK3S | <ul><li>- [x] Finished</li></ul>
-Prusa MK3S MMU2 | <ul><li>- [x] Finished</li></ul>
+Prusa MK1 |  ✔️ Finished ❕ No 3D visuals.
+Prusa MK2/MK2S |  ✔️ Finished ❕ No 3D visuals.
+Prusa MK2/MK2S MMU |  ✔️ Finished ❕ No 3D visuals.
+Prusa MK2.5 |  ✔️ Finished ❕ No 3D visuals.
+Prusa MK2.5 MMU2 |  ❌ Not Started
+Prusa MK2.5S |  ✔️ Finished ❕ No 3D visuals.
+Prusa MK2.5S MMU2 |  ❌ Not Started
+Prusa MK3 |  ✔️ Finished
+Prusa MK3 MMU2 |  ✔️ Finished
+Prusa MK3S |  ✔️ Finished
+Prusa MK3S MMU2 |  ✔️ Finished
 
 ### Command line arguments:
 - Current arguments can be viewed with the -h flag, should this README become outdated.
