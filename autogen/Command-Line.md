@@ -1,27 +1,24 @@
 ```
 ***************************************
-*            dev1+revd9630e3-modified *
+*            dev1+rev1740785-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
 
 USAGE: 
 
-   ./MK404  [--3d-extrusion] [--markdown] [-b] [--colour-extrusion] [-d]
-            ...  [--extrusion <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f
-            <filename>] [-g <none|lite|fancy|bear>] [--gdb] [--image-size
-            <128M|1G|256M|2G|32M|512M|64M>] [-k] [-l] [-m] [-n] [--script
-            <filename.txt>] [--scripthelp] [-s] [--sdimage <filename.img>]
-            [--test] [-t <string>] ...  [--tracerate <integer>] [-v] ... 
-            [-w] [--] [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
+   ./MK404  [--markdown] [-b] [--colour-extrusion] [-d] ...  [--extrusion
+            <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f <filename>] [-g
+            <none|lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G
+            |32M|512M|64M>] [-k] [-l] [-m] [-n] [--script <filename.txt>]
+            [--scripthelp] [-s] [--sdimage <filename.img>] [--test] [-t
+            <string>] ...  [--tracerate <integer>] [-v] ...  [-w] [--]
+            [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
             |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
             |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
 
 
 Where: 
-
-   --3d-extrusion
-     Visualize with 3D extrusions (can be GPU intensive for large prints)
 
    --markdown
      Used to auto-generate the items in refs/ as markdown
