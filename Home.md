@@ -6,17 +6,17 @@ This is a new addition so we'll see what it morphs into... I envision it'll expa
 ### Supported Printers, Current Status:
 Model|Status (Not started, In Progress, Awaiting Merge, or Finished)
 -----|------
-Prusa MK1 |  ✔️ Finished ❕ No 3D visuals.
-Prusa MK2/MK2S |  ✔️ Finished ❕ No 3D visuals.
-Prusa MK2/MK2S MMU |  ✔️ Finished ❕ No 3D visuals.
-Prusa MK2.5 |  ✔️ Finished ❕ No 3D visuals.
-Prusa MK2.5 MMU2 |  ❌ Not Started
-Prusa MK2.5S |  ✔️ Finished ❕ No 3D visuals.
-Prusa MK2.5S MMU2 |  ❌ Not Started
-Prusa MK3 |  ✔️ Finished
-Prusa MK3 MMU2 |  ✔️ Finished
-Prusa MK3S |  ✔️ Finished
-Prusa MK3S MMU2 |  ✔️ Finished
+Prusa MK1 |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
+Prusa MK2/MK2S |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
+Prusa MK2/MK2S MMU |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
+Prusa MK2.5 |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
+Prusa MK2.5 MMU2 |  :x: Not Started
+Prusa MK2.5S |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
+Prusa MK2.5S MMU2 |  :x: Not Started
+Prusa MK3 |  :heavy_check_mark:  Finished
+Prusa MK3 MMU2 |  :heavy_check_mark:  Finished
+Prusa MK3S |  :heavy_check_mark:  Finished
+Prusa MK3S MMU2 |  :heavy_check_mark:  Finished
 
 ### Command line arguments:
 - Current arguments can be viewed with the -h flag, should this README become outdated.
