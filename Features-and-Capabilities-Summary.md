@@ -3,35 +3,32 @@
 ### Hardware Simulation Features
 Name|Description|Status 
 ----|-----------|------
-A4982|MiniRambo Stepper driver| ⚠️ Functional, has known bug with MS step sizes
-ADC_Buttons |MMU buttons| ✔️ Works
-Beeper| Simulated buzzer |✔️ Works - with mute option.
-Button| Used as simulated Power Panic | ✔️ Works
-EEPROM|AVR persistent storage|  ✔️ Works
-Fan| Simulated fan component |✔️ Works - with tachometer feedback
-GCodeSniffer | Used to detect MMU toolchange T-codes | ✔️ Works
-GLHelper | Used to snapshot visuals for automated tests | ✔️ Works
-HC595| MMU shift register for LEDS/stepper control pins | ✔️ Works
-HD44780GL| GL variant of the display module |✔️ Works, with brightness support.
-Heater| Simulated heater cartridge | ✔️ Works, feeds back temperature to thermistors.
-IRSensor| IR-based MKxS sensor | ✔️ Works - v0.3 and 0.4 as well as disconnected/shorted states.
-LED|Generic indicator for UI | ✔️ Works
-MMU1| MK2 MMU/E stepper mux | ✔️ Works - controls 4 steppers as directed.
-MMU2| MMU2 |✔️ Works - complete Atmega32u4 simulated with attached hardware.
-PAT9125| MKx filament sensor| ✔️⚠️ Works - but behaviour could be more detailed.
-PINDA| Z-endstop sensor |✔️ Works, with XYZ calibration built in. ⚠️ No temperature behaviour/offsets, but has thermistor readout.
-RotaryEncoder| Input knob | ✔️ Works
-SDCard| Simulated SD card| ✔️ Works
-SerialLineMonitor| Used for automated testing and serial I/O | ✔️ Works
-Thermistor| Assorted temperature inputs | ✔️ Works  ⚠️ Bed/PINDA read higher than expected over 40C due to code in the official firmware (prusa3d#2601)
-TMC2130| Einsy RAMBO stepper driver | ✔️ Works ⚠️ Not all registers/features implemented, many are transparent to the simulator.
-uart_pty| Serial I/O for external connections (e.g. flashing, pronterface) |✔️ Works
-VoltageSrc| Simulated voltage readbacks for power rails | ✔️ Works
-w25x20cl| SPI flash chip for language storage on Einsy | ✔️ Works
-
+A4982|MiniRambo Stepper driver| :heavy_check_mark: works
+ADC_Buttons |MMU buttons| :heavy_check_mark: Works
+Beeper| Simulated buzzer |:heavy_check_mark: Works - with mute option.
+Button| Used as simulated Power Panic | :heavy_check_mark: Works
+EEPROM|AVR persistent storage|  :heavy_check_mark: Works
+Fan| Simulated fan component |:heavy_check_mark: Works - with tachometer feedback
+GCodeSniffer | Used to detect MMU toolchange T-codes | :heavy_check_mark: Works
+GLHelper | Used to snapshot visuals for automated tests | :heavy_check_mark: Works
+HC595| MMU shift register for LEDS/stepper control pins | :heavy_check_mark: Works
+HD44780GL| GL variant of the display module |:heavy_check_mark: Works, with brightness support.
+Heater| Simulated heater cartridge | :heavy_check_mark: Works, feeds back temperature to thermistors.
+IRSensor| IR-based MKxS sensor | :heavy_check_mark: Works - v0.3 and 0.4 as well as disconnected/shorted states.
+LED|Generic indicator for UI | :heavy_check_mark: Works
+MMU1| MK2 MMU/E stepper mux | :heavy_check_mark: Works - controls 4 steppers as directed.
+MMU2| MMU2 |:heavy_check_mark: Works - complete Atmega32u4 simulated with attached hardware.
+PAT9125| MKx filament sensor| :heavy_check_mark::warning: Works - but behaviour could be more detailed.
+PINDA| Z-endstop sensor |:heavy_check_mark: Works, with XYZ calibration built in. :warning: No temperature behaviour/offsets, but has thermistor readout.
+RotaryEncoder| Input knob | :heavy_check_mark: Works
+SDCard| Simulated SD card| :heavy_check_mark: Works
+SerialLineMonitor| Used for automated testing and serial I/O | :heavy_check_mark: Works
+Thermistor| Assorted temperature inputs | :heavy_check_mark: Works  :warning: Bed/PINDA read higher than expected over 40C due to code in the official firmware (prusa3d#2601)
+TMC2130| Einsy RAMBO stepper driver | :heavy_check_mark: Works :warning: Not all registers/features implemented, many are transparent to the simulator.
+uart_pty| Serial I/O for external connections (e.g. flashing, pronterface) |:heavy_check_mark: Works
+VoltageSrc| Simulated voltage readbacks for power rails | :heavy_check_mark: Works
+w25x20cl| SPI flash chip for language storage on Einsy | :heavy_check_mark: Works
 ### General features and status 
-
-
 
 - **The simulator can complete a self test!**
 
