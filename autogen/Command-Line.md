@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+reve10b9e8-modified *
+*            dev1+revb0d8cf8-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -10,12 +10,13 @@ USAGE:
    ./MK404  [--markdown] [-b] [--colour-extrusion] [-d] ...  [--extrusion
             <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f <filename>] [-g
             <none|lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G
-            |32M|512M|64M>] [-k] [-l] [-m] [-n] [--script <filename.txt>]
-            [--scripthelp] [-s] [--sdimage <filename.img>] [--test] [-t
-            <string>] ...  [--tracerate <integer>] [-v] ...  [-w] [--]
-            [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
-            |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
-            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
+            |32M|512M|64M>] [-k] [--klipper] [-l] [--marlin] [-m] [-n]
+            [--script <filename.txt>] [--scripthelp] [--sdimage
+            <filename.img>] [-s] [--skew-correct] [--test] [-t <string>]
+            ...  [--tracerate <integer>] [-v] ...  [-w] [--] [--version]
+            [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13|Prusa_MK25_mR13
+            |Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2
+            |Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
 
 
 Where: 
@@ -54,10 +55,16 @@ Where:
    -k,  --keys
      Prints the list of available keyboard controls
 
+   --klipper
+     Synonym for --skew-correct and --no-hacks
+
    -l,  --loadfw
      Directs the printer to load the default firmware file. (-f implies -l)
      If neither -l or -f are provided, the printer executes solely from its
      persisted flash.
+
+   --marlin
+     Synonym for --no-hacks
 
    -m,  --mute
      Tell a printer to mute any audio it may produce.
@@ -74,12 +81,15 @@ Where:
      Prints the available scripting commands for the current
      printer/context
 
+   --sdimage <filename.img>
+     Use the given SD card .img file instead of the default
+
    -s,  --serial
      Connect a printer's serial port to a PTY instead of printing its
      output to the console.
 
-   --sdimage <filename.img>
-     Use the given SD card .img file instead of the default
+   --skew-correct
+     Attempt to correct for fast clock skew of the simulated board
 
    --test
      Run it test mode (no graphics, don't auto-exit.
