@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+rev0f083c0-modified *
+*            dev1+rev8a8b048-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -12,11 +12,11 @@ USAGE:
             <none|lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G
             |32M|512M|64M>] [-k] [--klipper] [-l] [--marlin] [-m] [-n]
             [--script <filename.txt>] [--scripthelp] [--sdimage
-            <filename.img>] [-s] [--skew-correct] [--test] [-t <string>]
-            ...  [--tracerate <integer>] [-v] ...  [-w] [--] [--version]
-            [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13|Prusa_MK25_mR13
-            |Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2
-            |Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
+            <filename.img>] [-s] [--skew-correct] [--test] [--terminal] [-t
+            <string>] ...  [--tracerate <integer>] [-v] ...  [-w] [--]
+            [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
+            |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
+            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
 
 
 Where: 
@@ -93,6 +93,10 @@ Where:
 
    --test
      Run it test mode (no graphics, don't auto-exit.
+
+   --terminal
+     Enable an in-UI terminal for interactive scripting
+     (--EXPERIMENTAL!!--)
 
    -t <string>,  --trace <string>  (accepted multiple times)
      Enables VCD traces for the specified categories or IRQs. use '-t ?' to
