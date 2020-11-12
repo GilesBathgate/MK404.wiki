@@ -21,16 +21,16 @@ Prusa MK3S MMU2 |  :heavy_check_mark:  Finished
 ### Command line arguments:
 - Current arguments can be viewed with the -h flag, should this README become outdated.
 
-[Argument reference](CommandLine)
+[Argument reference](/vintagepc/MK404/wiki/Command-Line)
 
 ### Scripting:
 - The simulator supports basic command line scripting. At some point we will probably also support more advanced VCD input options.
 
 [General scripting info](/vintagepc/MK404/blob/master/scripts/Scripting.md)
 
-[Script command reference](Scripting)
+[Script command reference](/vintagepc/MK404/wiki/Scripting)
 
 ### Telemetry:
 - The simulator's VCD trace system is categorized so you can enable groups or individual trace items from the command line with the `-t` argument.
 
-[Trace option reference](TraceOptions)
+[Trace option reference](/vintagepc/MK404/wiki/Trace-Options)
