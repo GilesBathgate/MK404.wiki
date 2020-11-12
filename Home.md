@@ -7,11 +7,11 @@ This is a new addition so we'll see what it morphs into... I envision it'll expa
 Model|Status (Not started, In Progress, Awaiting Merge, or Finished)
 -----|------
 Prusa MK1 |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
-Prusa MK2/MK2S |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
-Prusa MK2/MK2S MMU |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
-Prusa MK2.5 |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
+Prusa MK2/MK2S |  :heavy_check_mark:  Finished 
+Prusa MK2/MK2S MMU |  :heavy_check_mark:  Finished
+Prusa MK2.5 |  :heavy_check_mark:  Finished
 Prusa MK2.5 MMU2 |  :x: Not Started
-Prusa MK2.5S |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
+Prusa MK2.5S |  :heavy_check_mark:  Finished
 Prusa MK2.5S MMU2 |  :x: Not Started
 Prusa MK3 |  :heavy_check_mark:  Finished
 Prusa MK3 MMU2 |  :heavy_check_mark:  Finished
