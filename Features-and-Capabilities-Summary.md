@@ -27,7 +27,7 @@ Thermistor| Assorted temperature inputs | :heavy_check_mark: Works  :warning: Be
 TMC2130| Einsy RAMBO stepper driver | :heavy_check_mark: Works :warning: Not all registers/features implemented, many are transparent to the simulator.
 uart_pty| Serial I/O for external connections (e.g. flashing, pronterface) |:heavy_check_mark: Works
 VoltageSrc| Simulated voltage readbacks for power rails | :heavy_check_mark: Works
-w25x20cl| SPI flash chip for language storage on Einsy | :heavy_check_mark: Works
+w25x20cl| SPI flash chip for language storage on Einsy | :heavy_check_mark: Works (`-f` will auto-load language data if found in the .hex)
 ### General features and status 
 
 - **The simulator can complete a self test!**
