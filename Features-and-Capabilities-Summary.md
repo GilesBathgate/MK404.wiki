@@ -3,7 +3,7 @@
 ### Hardware Simulation Features
 Name|Description|Status 
 ----|-----------|------
-A4982|MiniRambo Stepper driver| :heavy_check_mark: works
+A4982|MiniRambo Stepper driver| :heavy_check_mark: Works
 ADC_Buttons |MMU buttons| :heavy_check_mark: Works
 Beeper| Simulated buzzer |:heavy_check_mark: Works - with mute option.
 Button| Used as simulated Power Panic | :heavy_check_mark: Works
