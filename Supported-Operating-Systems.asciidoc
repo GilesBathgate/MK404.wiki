@@ -27,6 +27,8 @@ Windows is not natively supported, but MK404 can be run through Cygwin. It is cu
 * `libSDL-devel`
 * `avr-gcc`
 * `libpng-devel`
+* `xorg-server`
+* `xinit`
 
 #### Note on Native Builds
 - Due to SimAVR's heavy dependency on POSIX features (some of which we also use) and the fact I run Linux as my day-to-day OS, it is unlikely there will be a native Windows build in the foreseeable future. If you encounter issues with the Windows build, you are welcome to file a bug report and I'll make a best effort to address it, but I cannot make any guarantees.
