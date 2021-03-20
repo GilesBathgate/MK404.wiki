@@ -3,7 +3,7 @@
 # :construction:  Running MK404 with Cygwin (Work-in-progress) :construction: 
 
 ## Preparation
-. Obtain a copy of MK404. You can opt to compile from source, but for your convenience, our https://github.com/vintagepc/MK404/releases/tag/v1.0.2[Releases Page] contains pre-compiled multiplatform zip files with all binaries ready to go. 
+. Obtain a copy of MK404. You can opt to compile from source, but for your convenience, our https://github.com/vintagepc/MK404/releases/[Releases Page] contains pre-compiled multiplatform zip files with all binaries ready to go. 
 . Get a copy of the Cygwin installer: https://cygwin.com/setup-x86_64.exe[https://cygwin.com/setup-x86_64.exe]
 . Obtain a firmware .hex file from either https://www.prusa3d.com/drivers/[Prusa's Drivers Page] or https://github.com/prusa3d/Prusa-Firmware/releases[Prusa's Github releases]
 . Stock up on some Haribo. There are scary terminals ahead!
