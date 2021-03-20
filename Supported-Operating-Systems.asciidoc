@@ -13,7 +13,7 @@ Linux is the primary development environment, and should be fully supported and 
 
 ## Windows support:
 
-Windows is not natively supported, but MK404 can be run through Cygwin. It is currently passively maintained with a Cygwin build runner, but we do not actively test or use it. You can build and execute the program using Cygwin with the appropriate dependencies. These are:
+Windows is not natively supported, but MK404 can be run through Cygwin. It is currently passively maintained with a Cygwin build runner, but we do not actively test or use it. You can build and execute the program using Cygwin - see the detailed guide https://github.com/vintagepc/MK404/wiki/Running-under-Windows-(Cygwin)[HERE]. If you just wish to know what packages are required, they are:
 
 * `cmake`
 * `make`
