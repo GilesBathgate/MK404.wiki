@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+revcf52ae1-modified *
+*            dev1+rev14c0b33-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -10,13 +10,14 @@ USAGE:
    ./MK404  [--markdown] [-b] [--colour-extrusion] [-d] ...  [--extrusion
             <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f <filename>] [-g
             <none|lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G
-            |32M|512M|64M>] [-k] [--klipper] [-l] [--marlin] [-m] [-n]
-            [--script <filename.txt>] [--scripthelp] [--sdimage
-            <filename.img>] [-s] [--skew-correct] [--test] [--terminal] [-t
-            <string>] ...  [--tracerate <integer>] [-v] ...  [-w] [--]
-            [--version] [-h] <Prusa_MK1_mR13|Prusa_MK25S_mR13
-            |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
-            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
+            |32M|512M|64M>] [-k] [--klipper] [--lcd-scheme <0-2>] [-l]
+            [--marlin] [-m] [-n] [--script <filename.txt>] [--scripthelp]
+            [--sdimage <filename.img>] [-s] [--skew-correct] [--test]
+            [--terminal] [-t <string>] ...  [--tracerate <integer>] [-v]
+            ...  [-w] [--] [--version] [-h] <Prusa_MK1_mR13
+            |Prusa_MK25S_mR13|Prusa_MK25_mR13|Prusa_MK2MMU_mR13
+            |Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S
+            |Prusa_MK3SMMU2|Test_Printer>
 
 
 Where: 
@@ -57,6 +58,9 @@ Where:
 
    --klipper
      Synonym for --skew-correct and --no-hacks
+
+   --lcd-scheme <0-2>
+     Sets the default LCD colour scheme index, 0, 1, or 2
 
    -l,  --loadfw
      Directs the printer to load the default firmware file. (-f implies -l)
