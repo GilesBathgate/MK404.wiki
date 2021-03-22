@@ -22,19 +22,19 @@
 
 ## Locating MK404 
 . Locate and run the `Cygwin64 Terminal` from the Start menu.
-. Run the following command to start the X11 server (Cygwin/Linux's GUI system): `LIBGL_ALWAYS_SOFTWARE=1 startxwin -- -listen tcp`. If you are prompted whether to allow xwin.exe through the firewall, click 'Allow', as it uses the TCP protocol to receive connections from other local cygwin applications. `LIBGL_ALWAYS_SOFTWARE` is required as there are rendering bugs with freeglut's menus, scaling, and WGL.
+. Run the following command to start the X11 server (Cygwin/Linux's GUI system): `export LIBGL_ALWAYS_SOFTWARE=1` followed by  `startxwin`. If you are prompted whether to allow xwin.exe through the firewall, click 'Allow', as it uses the TCP protocol to receive connections from other local cygwin applications. `LIBGL_ALWAYS_SOFTWARE` is required as there are rendering bugs with freeglut's menus, scaling, and WGL.
 . You will need to have this running whenever you wish to start MK404. You will probably see a lot of logging output (but no errors) in the terminal. Relax and have a few more Haribo. 
 . Open a second terminal. We will now navigate to the location we placed MK404's executable. Cygwin is a Linux environment for Windows, so the syntax and paths are different from what you may be used to; you will not be able to use standard Windows command prompt commands here. 
 . the `cd` command still changes directories, but:
 .. forward slashes (`/`) are used to separate folders and files
-.. Spaces in the command line must be escaped with a backslash (`\`). 
+.. Spaces in folder or filenames must be escaped (preceded) by a backslash (`\`). 
 .. Windows drives appear as folders under `/cygdrive/`. For example, `C:\` is `/cygdrive/c/`
 . For example, if you placed MK404 in `C:\cygwin64\home\Joe Public\Documents\MK404-v1.0.2`, then the command you need to change to this directory is `cd /cygdrive/c/cygwin64/home/Joe\ Public/Documents/MK404-v1.0.2/`
 . If you have issues, double check your spelling. Cygwin has tab completion, so use it to your advantage! Type a few letters of what you are looking for and press `tab`. It will either complete the rest of what you started to type (if there was only one option) or complete as much as it can before you need to type some more to tell it which of the printed choices you want. 
 . Have some more Haribo, you're almost there!
 
 ## Launching
-. One last command must be run to tell the system we wish to use the X11 server for display. Execute the following command: `export DISPLAY=localhost:0.0`. You only need to do this once per terminal session. 
+. One last command must be run to tell the system we wish to use the X11 server for display. Execute the following command: `export DISPLAY=0.0`. You only need to do this once per terminal session. 
 . Now you are ready to launch MK404! When you run the following command, you should see the UI appear:
 `./MK404-cygwin.exe -f firmware_file.hex`. This will start MK404 and load `firmware_file.hex` into the flash memory of the simulated AVR. Be sure to change `firmware_file.hex` to match the file you wish to use!
 .. If you have issues, make sure the firmware file exists in this directory! Use `ls` to list the files in the current folder in the terminal.
