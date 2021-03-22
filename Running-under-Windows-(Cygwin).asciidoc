@@ -22,9 +22,8 @@
 
 ## Locating MK404 
 . Locate and run the `Cygwin64 Terminal` from the Start menu.
-. Run the following command to start the X11 server (Cygwin/Linux's GUI system): `startxwin -- -listen tcp`. If you are prompted whether to allow xwin.exe through the firewall, click 'Allow', as it uses the TCP protocol to receive connections from other local cygwin applications.
+. Run the following command to start the X11 server (Cygwin/Linux's GUI system): `LIBGL_ALWAYS_SOFTWARE=1 startxwin -- -listen tcp`. If you are prompted whether to allow xwin.exe through the firewall, click 'Allow', as it uses the TCP protocol to receive connections from other local cygwin applications. `LIBGL_ALWAYS_SOFTWARE` is required as there are rendering bugs with freeglut's menus, scaling, and WGL.
 . You will need to have this running whenever you wish to start MK404. You will probably see a lot of logging output (but no errors) in the terminal. Relax and have a few more Haribo. 
-(To-do: I think this can be replaced with just `startx` which negates the need for a second terminal)
 . Open a second terminal. We will now navigate to the location we placed MK404's executable. Cygwin is a Linux environment for Windows, so the syntax and paths are different from what you may be used to; you will not be able to use standard Windows command prompt commands here. 
 . the `cd` command still changes directories, but:
 .. forward slashes (`/`) are used to separate folders and files
