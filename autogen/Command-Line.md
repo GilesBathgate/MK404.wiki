@@ -1,16 +1,17 @@
 ```
 ***************************************
-*            dev1+revf971410-modified *
+*            dev1+rev7b5d679-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
 
 USAGE: 
 
-   ./MK404  [--markdown] [-b] [--colour-extrusion] [-d] ...  [--extrusion
-            <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f <filename>] [-g
-            <none|lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G
-            |32M|512M|64M>] [-k] [--klipper] [--lcd-scheme <0-2>] [-l]
+   ./MK404  [--markdown] [-b] [--bootloader-file <string>]
+            [--colour-extrusion] [-d] ...  [--debugcore] [--extrusion <Line
+            |Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f <filename>] [-g <none
+            |lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G|32M
+            |512M|64M>] [-k] [--klipper] [--lcd-scheme <0-2>] [-l]
             [--marlin] [-m] [-n] [--script <filename.txt>] [--scripthelp]
             [--sdimage <filename.img>] [-s] [--skew-correct] [--test]
             [--terminal] [-t <string>] ...  [--tracerate <integer>] [-v]
@@ -29,11 +30,19 @@ Where:
      Run bootloader on first start instead of going straight to the
      firmware.
 
+   --bootloader-file <string>
+     Specifies a .hex file to load as the bootloader. If empty, () no
+     bootloader is loaded, if unspecified the default is used.
+
    --colour-extrusion
      Colours extrusion by width (for advanced step/extrusion debugging.
 
    -d,  --debug  (accepted multiple times)
      Increases debugging output, where supported.
+
+   --debugcore
+     Uses a debug version of the chip with more flash space.
+     Board-dependent.
 
    --extrusion <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>
      Set Print visual type. HR options create a LOT of triangles, do not
