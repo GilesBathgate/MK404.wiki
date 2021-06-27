@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+rev86699d2-modified *
+*            dev1+rev2bdd92c-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -105,7 +105,8 @@ Where:
      Attempt to correct for fast clock skew of the simulated board
 
    --test
-     Run it test mode (no graphics, don't auto-exit.
+     Run it test mode (don't auto-exit due to lack of GL event loop and
+     waiting for the window to close)
 
    --terminal
      Enable an in-UI terminal for interactive scripting
