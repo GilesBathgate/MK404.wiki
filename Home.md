@@ -20,6 +20,7 @@ Prusa MK3S MMU2 |  :heavy_check_mark:  Finished
 
 ### Command line arguments:
 - Current arguments can be viewed with the -h flag, should this README become outdated.
+- See the [Command line configurator](https://vintagepc.github.io/MK404/MK404Exec.html) for a new tool!
 
 [Argument reference](/vintagepc/MK404/wiki/Command-Line)
 
