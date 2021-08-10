@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+revf66f6af-modified *
+*            dev1+rev03b0780-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -9,16 +9,16 @@ USAGE:
 
    ./MK404  [--markdown] [-b] [--bootloader-file <string>]
             [--colour-extrusion] [-d] ...  [--debugcore] [--extrusion <Line
-            |Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-f <filename>] [-g <none
-            |lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G|32M
-            |512M|64M>] [-k] [--klipper] [--lcd-scheme <0-2>] [-l]
-            [--marlin] [-m] [-n] [--script <filename.txt>] [--scripthelp]
-            [--sdimage <filename.img>] [-s] [--skew-correct] [--test]
-            [--terminal] [-t <string>] ...  [--tracerate <integer>] [-v]
-            ...  [-w] [--] [--version] [-h] <Prusa_MK1_mR13
-            |Prusa_MK25S_mR13|Prusa_MK25_mR13|Prusa_MK2MMU_mR13
-            |Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S
-            |Prusa_MK3SMMU2|Test_Printer>
+            |Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-F <filename>] [-f
+            <filename>] [-g <none|lite|fancy|bear>] [--gdb] [--image-size
+            <128M|1G|256M|2G|32M|512M|64M>] [-k] [--klipper] [--lcd-scheme
+            <0-2>] [-l] [--marlin] [-m] [-n] [--script <filename.txt>]
+            [--scripthelp] [--sdimage <filename.img>] [-s] [--skew-correct]
+            [--test] [--terminal] [-t <string>] ...  [--tracerate
+            <integer>] [-v] ...  [-w] [--] [--version] [-h] <IPCPrinter
+            |IPCPrinter_MMU2|Prusa_MK1_mR13|Prusa_MK25S_mR13
+            |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
+            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
 
 
 Where: 
@@ -47,6 +47,10 @@ Where:
    --extrusion <Line|Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>
      Set Print visual type. HR options create a LOT of triangles, do not
      use for large prints!
+
+   -F <filename>,  --firmware2 <filename>
+     secondary hex/afx/elf Firmware file to load to MMU, if present
+     (default MM-control-01.hex)
 
    -f <filename>,  --firmware <filename>
      hex/afx/elf Firmware file to load (default MK3S.afx)
@@ -135,9 +139,9 @@ Where:
    -h,  --help
      Displays usage information and exits.
 
-   <Prusa_MK1_mR13|Prusa_MK25S_mR13|Prusa_MK25_mR13|Prusa_MK2MMU_mR13
-      |Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2
-      |Test_Printer>
+   <IPCPrinter|IPCPrinter_MMU2|Prusa_MK1_mR13|Prusa_MK25S_mR13
+      |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
+      |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
      Model name of the printer to run
 
 
