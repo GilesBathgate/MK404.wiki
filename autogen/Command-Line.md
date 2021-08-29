@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+rev613043b-modified *
+*            dev1+reva99f290-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -18,7 +18,8 @@ USAGE:
             <integer>] [-v] ...  [-w] [--] [--version] [-h] <IPCPrinter
             |IPCPrinter_MMU2|Prusa_MK1_mR13|Prusa_MK25S_mR13
             |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
-            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
+            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2
+            |Test_Printer>
 
 
 Where: 
@@ -141,7 +142,7 @@ Where:
 
    <IPCPrinter|IPCPrinter_MMU2|Prusa_MK1_mR13|Prusa_MK25S_mR13
       |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
-      |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Test_Printer>
+      |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2|Test_Printer>
      Model name of the printer to run
 
 
