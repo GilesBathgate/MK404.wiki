@@ -1,4 +1,6 @@
 # Select a printer to view keyboard controls:
+- [Key-Controls-Prusa_CW1](Key-Controls-Prusa_CW1)
+- [Key-Controls-Prusa_CW1S](Key-Controls-Prusa_CW1S)
 - [Key-Controls-Prusa_MK1_mR13](Key-Controls-Prusa_MK1_mR13)
 - [Key-Controls-Prusa_MK25S_mR13](Key-Controls-Prusa_MK25S_mR13)
 - [Key-Controls-Prusa_MK25_mR13](Key-Controls-Prusa_MK25_mR13)
@@ -8,3 +10,4 @@
 - [Key-Controls-Prusa_MK3MMU2](Key-Controls-Prusa_MK3MMU2)
 - [Key-Controls-Prusa_MK3S](Key-Controls-Prusa_MK3S)
 - [Key-Controls-Prusa_MK3SMMU2](Key-Controls-Prusa_MK3SMMU2)
+- [Key-Controls-Prusa_MMU2](Key-Controls-Prusa_MMU2)

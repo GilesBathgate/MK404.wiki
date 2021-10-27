@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+rev3b10f40-modified *
+*            dev1+rev029cc59-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -16,10 +16,10 @@ USAGE:
             [--scripthelp] [--sdimage <filename.img>] [-s] [--skew-correct]
             [--test] [--terminal] [-t <string>] ...  [--tracerate
             <integer>] [-v] ...  [-w] [--] [--version] [-h] <IPCPrinter
-            |IPCPrinter_MMU2|Prusa_MK1_mR13|Prusa_MK25S_mR13
-            |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
-            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2
-            |Test_Printer>
+            |IPCPrinter_MMU2|Prusa_CW1|Prusa_CW1S|Prusa_MK1_mR13
+            |Prusa_MK25S_mR13|Prusa_MK25_mR13|Prusa_MK2MMU_mR13
+            |Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S
+            |Prusa_MK3SMMU2|Prusa_MMU2|Test_Printer>
 
 
 Where: 
@@ -140,9 +140,10 @@ Where:
    -h,  --help
      Displays usage information and exits.
 
-   <IPCPrinter|IPCPrinter_MMU2|Prusa_MK1_mR13|Prusa_MK25S_mR13
-      |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
-      |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2|Test_Printer>
+   <IPCPrinter|IPCPrinter_MMU2|Prusa_CW1|Prusa_CW1S|Prusa_MK1_mR13
+      |Prusa_MK25S_mR13|Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13
+      |Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2
+      |Test_Printer>
      Model name of the printer to run
 
 

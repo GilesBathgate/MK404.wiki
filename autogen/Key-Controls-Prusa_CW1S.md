@@ -1,0 +1,15 @@
+Available Key Controls:
+- `Enter` - Pushes and releases the encoder button 
+- `+` - Start VCD trace 
+- `-` - Stop VCD trace 
+- `1` - Toggles LCD Colour scheme 
+- `S` - Take a snapshot of the LCD 
+- `h` - Pushes and long-holds the encoder button. 
+- `l` - Opens/closes the lid 
+- `m` - Mutes buzzer audio tones 
+- `q` - Shuts down the board and exits 
+- `r` - Resets the AVR/board 
+- `s` - Twists encoder CW 
+- `t` - Inserts/removes the IPA tank 
+- `w` - Twists encoder CCW 
+- `z` - Pauses/resumes AVR execution 
