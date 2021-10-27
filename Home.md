@@ -6,6 +6,8 @@ This is a new addition so we'll see what it morphs into... I envision it'll expa
 ### Supported Printers, Current Status:
 Model|Status (Not started, In Progress, Awaiting Merge, or Finished)
 -----|------
+Prusa CW1 |  :heavy_check_mark:  Passes self-test :grey_exclamation:  No 3D visuals.
+Prusa CW1S |  :heavy_check_mark:  Passes self-test :grey_exclamation:  No 3D visuals.
 Prusa MK1 |  :heavy_check_mark:  Finished :grey_exclamation:  No 3D visuals.
 Prusa MK2/MK2S |  :heavy_check_mark:  Finished 
 Prusa MK2/MK2S MMU |  :heavy_check_mark:  Finished
