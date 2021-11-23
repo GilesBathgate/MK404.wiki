@@ -34,7 +34,7 @@
 . Have some more Haribo, you're almost there!
 
 ## Launching
-. One last command must be run to tell the system we wish to use the X11 server for display. Execute the following command: `export DISPLAY=0.0`. You only need to do this once per terminal session. 
+. One last command must be run to tell the system we wish to use the X11 server for display. Execute the following command: `export DISPLAY=:0.0`. You only need to do this once per terminal session. 
 . Now you are ready to launch MK404! When you run the following command, you should see the UI appear:
 `./MK404-cygwin.exe -f firmware_file.hex`. This will start MK404 and load `firmware_file.hex` into the flash memory of the simulated AVR. Be sure to change `firmware_file.hex` to match the file you wish to use!
 .. If you have issues, make sure the firmware file exists in this directory! Use `ls` to list the files in the current folder in the terminal.
